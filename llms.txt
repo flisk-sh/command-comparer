@@ -1,0 +1,19 @@
+---
+layout: null
+---
+# {{ site.title }}
+
+> Side-by-side commands for Flisk and the tools people use for the same jobs. Every cell links to the official docs
+> or source behind it. {{ site.data.meta.footer_note }}
+> Flisk commands were last checked on {{ site.data.meta.checked.date }} against version {{ site.data.meta.checked.version }}.
+
+## Comparisons
+
+{% for t in site.data.tabs %}- [{{ t.title }}]({{ site.url }}{{ site.baseurl }}/{% unless forloop.first %}{{ t.id }}/{% endunless %}): {{ t.blurb }}
+{% endfor %}
+## More
+
+- [Pick tools]({{ site.url }}{{ site.baseurl }}/pick/): build a table from any set of tools.
+- [About]({{ site.url }}{{ site.baseurl }}/about/)
+- [Data as JSON]({{ site.url }}{{ site.baseurl }}/assets/compare.json)
+- [Source]({{ site.repo_url }}): MIT.
