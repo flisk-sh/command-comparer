@@ -9,7 +9,7 @@ tasks:
         cmd:
           - flisk project
           - flisk init
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/project.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/project.ts"
       skaffold:
         cmd: skaffold init
         note: Looks for Dockerfiles and Kubernetes manifests and writes skaffold.yaml.
@@ -27,7 +27,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk resource api --type backend
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts"
       skaffold:
         status: none
         note: No command. You add an artifact and its manifests to skaffold.yaml.
@@ -46,7 +46,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk up
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       skaffold:
         cmd: skaffold dev
         note: Builds, deploys and redeploys when files change.
@@ -65,7 +65,7 @@ tasks:
       flisk:
         status: "none"
         note: Local only. Flisk never deploys
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/kubernetes-dev.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/kubernetes-dev.md"
       skaffold:
         cmd: skaffold run
         note: Builds and deploys once. skaffold deploy ships pre-built images.
@@ -83,7 +83,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/kubernetes-dev.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/kubernetes-dev.md"
       skaffold:
         cmd: skaffold build
         source: "https://skaffold.dev/docs/references/cli/"
@@ -99,7 +99,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk logs -s api
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/logs.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/logs.ts"
       skaffold:
         cmd: skaffold run --tail
         status: partial
@@ -117,7 +117,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk status
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts"
       skaffold:
         status: none
         note: No status command. Use kubectl to see what is running in the cluster.
@@ -136,7 +136,7 @@ tasks:
         cmd: flisk run api -- sh
         status: partial
         note: Runs locally with the service's environment. There is no pod to enter.
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/run.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/run.ts"
       skaffold:
         status: none
         note: No shell command. skaffold exec runs a custom action, not a shell.
@@ -154,7 +154,7 @@ tasks:
       flisk:
         status: "none"
         note: Flisk writes no Kubernetes manifests
-        source: "https://github.com/flisk-sh/flisk/blob/main/AGENTS.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/AGENTS.md"
       skaffold:
         cmd: skaffold render
         note: Builds and tags images, then prints the rendered manifests.
@@ -173,7 +173,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk config verify
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/config.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/config.ts"
       skaffold:
         cmd: skaffold diagnose --yaml-only
         note: Prints the effective skaffold.yaml.
@@ -193,7 +193,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk down
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/down.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/down.ts"
       skaffold:
         cmd: skaffold delete
         note: Deletes what Skaffold deployed. skaffold dev also cleans up on exit.

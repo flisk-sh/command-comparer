@@ -9,7 +9,7 @@ tasks:
         cmd:
           - flisk project
           - flisk init
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/project.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/project.ts"
       nx:
         cmd: "npx create-nx-workspace my-app"
         source: "https://nx.dev/docs/reference/create-nx-workspace"
@@ -22,7 +22,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk resource api --type backend
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts"
       nx:
         cmd: "nx g @nx/react:lib packages/mylib"
         note: "Generators come from plugins such as @nx/react."
@@ -36,7 +36,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk up
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       nx:
         cmd: "nx run-many -t dev"
         note: "Runs the dev target of each project."
@@ -51,7 +51,7 @@ tasks:
       flisk:
         status: "none"
         note: "Flisk runs services, not build tasks"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/monorepo-tools.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/monorepo-tools.md"
       nx:
         cmd: "nx run-many -t build test"
         source: "https://nx.dev/docs/features/run-tasks"
@@ -64,7 +64,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/monorepo-tools.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/monorepo-tools.md"
       nx:
         cmd: "nx affected -t build"
         source: "https://nx.dev/docs/reference/nx-commands"
@@ -78,7 +78,7 @@ tasks:
       flisk:
         status: "none"
         note: Flisk caches nothing
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/monorepo-tools.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/monorepo-tools.md"
       nx:
         cmd: "nx reset"
         note: "Also stops the Nx daemon and clears workspace data."
@@ -93,7 +93,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/monorepo-tools.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/monorepo-tools.md"
       nx:
         cmd: "nx graph"
         source: "https://nx.dev/docs/reference/nx-commands"
@@ -106,7 +106,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk resources
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resources.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resources.ts"
       nx:
         cmd: "nx show projects"
         source: "https://nx.dev/docs/reference/nx-commands"
@@ -119,7 +119,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk doctor
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/doctor.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/doctor.ts"
       nx:
         cmd: "nx report"
         status: "partial"

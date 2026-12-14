@@ -10,7 +10,7 @@ tasks:
           - flisk resource api --type backend --feature prisma
           - flisk resource api --type backend --feature drizzle
         note: Prisma also adds a migrator resource
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts"
       prisma:
         cmd: prisma orm init
         note: "In Prisma 7: prisma init"
@@ -34,7 +34,7 @@ tasks:
       flisk:
         status: "none"
         note: "Flisk runs migrations, it does not write them"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       prisma:
         cmd:
           - prisma contract emit
@@ -60,7 +60,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: The migrator runs before the API starts
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/CHANGELOG.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/CHANGELOG.md"
       prisma:
         cmd: prisma db migrate
         note: "In Prisma 7: prisma migrate deploy"
@@ -83,7 +83,7 @@ tasks:
         cmd: flisk status
         status: partial
         note: "Shows the migrator resource, not each migration"
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts"
       prisma:
         cmd: prisma migration status
         note: "In Prisma 7: prisma migrate status"
@@ -103,7 +103,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       prisma:
         status: "none"
         note: "Not in Prisma 8. In Prisma 7: prisma migrate reset"
@@ -127,7 +127,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       prisma:
         status: "none"
         note: "Not in Prisma 8. In Prisma 7: prisma studio"
@@ -147,7 +147,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       prisma:
         cmd: prisma contract infer
         note: "In Prisma 7: prisma db pull"
@@ -168,7 +168,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       prisma:
         cmd: prisma migration check
         note: "Detects hand-edited or deleted migration files"
@@ -192,7 +192,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       prisma:
         status: "none"
         note: "Not in Prisma 8. In Prisma 7: prisma db seed"

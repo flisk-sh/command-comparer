@@ -7,7 +7,7 @@ flisk:
   name: Flisk
   tagline: Local dev stack
   site: https://flisk.sh
-  docs: https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md
+  docs: https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md
 terraform:
   name: Terraform
   tagline: Provisions infrastructure

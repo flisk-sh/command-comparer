@@ -95,7 +95,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk restart api
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/restart.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/restart.ts
       skaffold:
         status: none
         note: No per-service restart.
@@ -114,7 +114,7 @@ Rules for the data:
 - A Flisk command must be a real one. Check it with `flisk <command> --help`.
 - Another tool's command must come from that tool's official docs, linked in `source`.
 - If a tool has no command for the task, write `status: none` and point `source` at the command reference that shows it. Do not fill the cell with a guess.
-- Public numbers about Flisk must use the wording in Flisk's [claims registry](https://github.com/flisk-sh/flisk/blob/main/docs/claims.md). This site uses none.
+- Public numbers about Flisk must use the wording in Flisk's [claims registry](https://github.com/flisk-sh/flisk-cli/blob/main/docs/claims.md). This site uses none.
 
 ## Check the data
 

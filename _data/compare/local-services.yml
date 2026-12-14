@@ -9,7 +9,7 @@ tasks:
         cmd:
           - flisk project
           - flisk init
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/project.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/project.ts"
       localstack:
         cmd: lstk setup aws
         status: partial
@@ -28,7 +28,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: Also starts your app
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       localstack:
         cmd: lstk start
         source: "https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/lifecycle-commands/"
@@ -44,7 +44,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk down
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/down.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/down.ts"
       localstack:
         cmd: lstk stop
         source: "https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/lifecycle-commands/"
@@ -61,7 +61,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk status
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts"
       localstack:
         cmd: lstk status
         source: "https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/lifecycle-commands/"
@@ -78,7 +78,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk logs
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/logs.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/logs.ts"
       localstack:
         cmd: lstk logs
         source: "https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/lifecycle-commands/"
@@ -95,7 +95,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk networks
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/networks.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/networks.ts"
       localstack:
         cmd: lstk status
         status: partial
@@ -116,7 +116,7 @@ tasks:
       flisk:
         cmd: flisk config enable-infra monitoring
         note: "Optional services only, such as monitoring"
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/config.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/config.ts"
       localstack:
         status: none
         note: "Set SERVICES in an env profile in config.toml"
@@ -134,7 +134,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       localstack:
         cmd: lstk reset
         note: "Clears in-memory state, AWS emulator only"
@@ -153,7 +153,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk doctor
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/doctor.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/doctor.ts"
       localstack:
         cmd: lstk doctor
         source: "https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/doctor/"

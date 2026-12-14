@@ -30,7 +30,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk connect claude
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/connect.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/connect.ts"
       warp:
         status: "none"
         source: "https://docs.warp.dev/agents/cli/oz-cli/"
@@ -52,7 +52,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk mcp
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/mcp.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/mcp.ts"
       warp:
         status: "none"
         note: "oz only attaches MCP servers (--mcp, oz mcp list)"
@@ -75,7 +75,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk up
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       warp:
         status: "none"
         source: "https://docs.warp.dev/agents/cli/oz-cli/"
@@ -99,7 +99,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk agent sessions bot
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/agent.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/agent.ts"
       warp:
         cmd: "oz run list"
         status: "partial"
@@ -125,7 +125,7 @@ tasks:
       flisk:
         status: "none"
         note: One stack per project
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       warp:
         cmd: 'oz agent run-cloud --environment <ENVIRONMENT_ID> --prompt "..."'
         status: "partial"
@@ -150,7 +150,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       warp:
         cmd: "oz agent skills --repo owner/repo"
         status: "partial"
@@ -172,7 +172,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       warp:
         status: "none"
         source: "https://docs.warp.dev/agents/cli/oz-cli/"
