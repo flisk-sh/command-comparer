@@ -8,7 +8,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: Needs a command in each service.json
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/run-without-docker.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/run-without-docker.md"
       process-compose:
         cmd: process-compose up
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_up/"
@@ -24,7 +24,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk up --dry-run
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/run-without-docker.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/run-without-docker.md"
       process-compose:
         cmd:
           - process-compose graph
@@ -45,7 +45,7 @@ tasks:
       flisk:
         status: "none"
         note: flisk up stays in the foreground
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/run-without-docker.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/run-without-docker.md"
       process-compose:
         cmd: process-compose up -D
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_up/"
@@ -62,7 +62,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk status
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts"
       process-compose:
         cmd: process-compose process list
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_process_list/"
@@ -78,7 +78,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk logs -s api
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/run-without-docker.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/run-without-docker.md"
       process-compose:
         cmd: process-compose process logs api -f
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_process_logs/"
@@ -96,7 +96,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk restart api
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/restart.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/restart.ts"
       process-compose:
         cmd: process-compose process restart api
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_process_restart/"
@@ -112,7 +112,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       process-compose:
         cmd: process-compose process stop api
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_process_stop/"
@@ -128,7 +128,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk down
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/run-without-docker.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/run-without-docker.md"
       process-compose:
         cmd: process-compose down
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose_down/"
@@ -147,7 +147,7 @@ tasks:
         cmd: flisk ui
         status: partial
         note: Not yet for local processes
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/ui.tsx"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/ui.tsx"
       process-compose:
         cmd:
           - process-compose up
@@ -168,7 +168,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       process-compose:
         status: none
         source: "https://f1bonacc1.github.io/process-compose/cli/process-compose/"

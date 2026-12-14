@@ -7,7 +7,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk resource api --type backend
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts"
       compose:
         cmd: docker init
         status: partial
@@ -23,7 +23,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk up
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       compose:
         cmd: docker compose up
         source: "https://docs.docker.com/reference/cli/docker/compose/up/"
@@ -37,7 +37,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: Generated Tilt live_update
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       compose:
         cmd: docker compose up --watch
         note: Needs develop.watch rules in compose.yaml.
@@ -52,7 +52,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk up --only api
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       compose:
         cmd: docker compose up api
         note: Also starts linked services.
@@ -68,7 +68,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: dependsOn waits for /health
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/compose-tilt.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/compose-tilt.md"
       compose:
         cmd: docker compose up --wait
         note: Implies detached mode.
@@ -83,7 +83,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk status
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts"
       compose:
         cmd: docker compose ps
         source: "https://docs.docker.com/reference/cli/docker/compose/ps/"
@@ -96,7 +96,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk logs -s api
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/logs.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/logs.ts"
       compose:
         cmd: docker compose logs -f api
         source: "https://docs.docker.com/reference/cli/docker/compose/logs/"
@@ -109,7 +109,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk restart api
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/restart.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/restart.ts"
       compose:
         cmd: docker compose restart api
         note: Does not apply compose file changes.
@@ -126,7 +126,7 @@ tasks:
         cmd: flisk run api -- sh
         status: partial
         note: Runs on your machine with the service's environment, not inside a container.
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/run.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/run.ts"
       compose:
         cmd: docker compose exec api sh
         source: "https://docs.docker.com/reference/cli/docker/compose/exec/"
@@ -141,7 +141,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk networks
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/networks.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/networks.ts"
       compose:
         cmd: docker compose port api 80
         status: partial
@@ -157,7 +157,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk config verify
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/config.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/config.ts"
       compose:
         cmd: docker compose config -q
         source: "https://docs.docker.com/reference/cli/docker/compose/config/"
@@ -172,7 +172,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk down
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/down.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/down.ts"
       compose:
         cmd: docker compose down
         source: "https://docs.docker.com/reference/cli/docker/compose/down/"

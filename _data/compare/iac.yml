@@ -11,7 +11,7 @@ tasks:
           - flisk init
         status: partial
         note: "A local dev project, not infrastructure"
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/project.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/project.ts"
       terraform:
         cmd: terraform init
         status: "partial"
@@ -39,7 +39,7 @@ tasks:
         cmd: flisk config verify
         status: partial
         note: Checks generated local files
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/config.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/config.ts"
       terraform:
         cmd: terraform validate
         source: "https://developer.hashicorp.com/terraform/cli/commands/validate"
@@ -66,7 +66,7 @@ tasks:
         cmd: flisk up --dry-run
         status: partial
         note: Shows what would start locally
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       terraform:
         cmd: terraform plan
         source: "https://developer.hashicorp.com/terraform/cli/commands/plan"
@@ -91,7 +91,7 @@ tasks:
         cmd: flisk up
         status: partial
         note: "Starts local services, provisions nothing"
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       terraform:
         cmd: terraform apply
         source: "https://developer.hashicorp.com/terraform/cli/commands/apply"
@@ -115,7 +115,7 @@ tasks:
         cmd: flisk down
         status: partial
         note: Stops local services
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/down.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/down.ts"
       terraform:
         cmd: terraform destroy
         source: "https://developer.hashicorp.com/terraform/cli/commands/destroy"
@@ -139,7 +139,7 @@ tasks:
         cmd: flisk networks
         status: partial
         note: Local service URLs
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/networks.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/networks.ts"
       terraform:
         cmd: terraform output
         source: "https://developer.hashicorp.com/terraform/cli/commands/output"
@@ -166,7 +166,7 @@ tasks:
         cmd: flisk status
         status: partial
         note: Local services only
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts"
       terraform:
         cmd: terraform state list
         source: "https://developer.hashicorp.com/terraform/cli/commands/state/list"
@@ -192,7 +192,7 @@ tasks:
         cmd: flisk import ./my-app
         status: partial
         note: "Reads a docker-compose.yml, not cloud resources"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md#flisk-import-dir"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md#flisk-import-dir"
       terraform:
         cmd: terraform import aws_instance.foo i-abcd1234
         source: "https://developer.hashicorp.com/terraform/cli/commands/import"
@@ -215,7 +215,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md"
       terraform:
         cmd: terraform fmt
         source: "https://developer.hashicorp.com/terraform/cli/commands/fmt"
@@ -239,7 +239,7 @@ tasks:
         cmd: flisk up
         status: partial
         note: Live reload for local services
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       terraform:
         status: "none"
         source: "https://developer.hashicorp.com/terraform/cli/commands"

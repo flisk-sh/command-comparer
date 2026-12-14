@@ -11,7 +11,7 @@ tasks:
           - flisk init
           - flisk create
         note: Writes the master config. flisk create asks a few questions first. Or clone a starter.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/project.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/project.ts
       terraform:
         cmd: terraform init
         status: partial
@@ -50,7 +50,7 @@ tasks:
           - flisk resource api --type backend
           - flisk tool add react
         note: Creates the service and its service.json. Also frontend, worker, mcp, agent. Or add a tool by name.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts
       terraform:
         status: none
         note: No scaffold command. You add a resource block to a .tf file.
@@ -86,7 +86,7 @@ tasks:
       flisk:
         cmd: flisk import ./my-app
         note: One bring-your-own service.json per Compose service. --dry-run previews.
-        source: https://github.com/flisk-sh/flisk/blob/main/docs/cheat-sheet.md#flisk-import-dir
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/docs/cheat-sheet.md#flisk-import-dir
       terraform:
         status: none
         note: terraform import adopts cloud resources into state, not Compose files.
@@ -122,7 +122,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: Starts every service with Tilt watching. Add a stack name for one stack.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts
       terraform:
         cmd: terraform apply
         status: partial
@@ -159,7 +159,7 @@ tasks:
       flisk:
         cmd: flisk up --only orders-api
         note: Also starts dependsOn services and shared infrastructure.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts
       terraform:
         cmd: terraform apply -target=ADDRESS
         status: partial
@@ -198,7 +198,7 @@ tasks:
       flisk:
         cmd: flisk up --dry-run
         note: Shows what would start, without starting it.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts
       terraform:
         cmd: terraform plan
         note: Shows the changes apply would make to your infrastructure.
@@ -235,7 +235,7 @@ tasks:
       flisk:
         cmd: flisk restart api
         note: Triggers an update in the running stack. Calls tilt trigger.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/restart.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/restart.ts
       terraform:
         cmd: terraform apply -replace=ADDRESS
         status: partial
@@ -273,7 +273,7 @@ tasks:
       flisk:
         cmd: flisk down
         note: Stops all Tilt resources. --dry-run shows what would stop.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/down.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/down.ts
       terraform:
         cmd: terraform destroy
         note: Destroys the real infrastructure Terraform created, not a local dev stack.
@@ -309,7 +309,7 @@ tasks:
       flisk:
         cmd: flisk status
         note: --unhealthy lists failing or starting services. --json is for scripts.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/status.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/status.ts
       terraform:
         cmd: terraform state list
         status: partial
@@ -347,7 +347,7 @@ tasks:
       flisk:
         cmd: flisk logs -s api --since 5m
         note: A bounded snapshot of recent lines. --unhealthy reads only failing services.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/logs.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/logs.ts
       terraform:
         status: none
         note: Terraform does not run your services. TF_LOG turns on Terraform's own debug log.
@@ -385,7 +385,7 @@ tasks:
       flisk:
         cmd: flisk networks
         note: Lists the Traefik-routed URL of every service. Add --raw to print URLs only.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/networks.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/networks.ts
       terraform:
         cmd: terraform output
         status: partial
@@ -425,7 +425,7 @@ tasks:
       flisk:
         cmd: flisk doctor
         note: Checks Docker, Tilt, disk space, networks. --fix repairs unused networks.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/doctor.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/doctor.ts
       terraform:
         status: none
         note: No environment check. terraform version prints versions only.
@@ -466,7 +466,7 @@ tasks:
       flisk:
         cmd: flisk config verify
         note: Checks generated files match .flisk/project.json. regenerate fixes drift.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/config.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/config.ts
       terraform:
         cmd: terraform validate
         note: Checks .tf syntax and consistency. Does not contact remote state or providers.
@@ -504,7 +504,7 @@ tasks:
       flisk:
         cmd: flisk connect claude
         note: Writes the MCP entry and Flisk skills. Also cursor and codex.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/connect.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/connect.ts
       terraform:
         cmd: claude mcp add terraform -s user -t stdio -- docker run -i --rm hashicorp/terraform-mcp-server
         status: partial
@@ -545,7 +545,7 @@ tasks:
           - flisk down --prune-networks
           - flisk doctor --fix --scope machine
         note: First removes this project's unused networks. Second also clears other Flisk projects'.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/doctor.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/doctor.ts
       terraform:
         status: none
         note: Terraform manages what is in its state, not leftovers on your machine.
@@ -581,7 +581,7 @@ tasks:
       flisk:
         cmd: flisk run orders-api -- sh
         note: Runs on your machine with the service's environment. Add --json for scripts.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/run.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/run.ts
       terraform:
         status: none
         note: No command for it. Terraform manages infrastructure, not running processes.
@@ -618,7 +618,7 @@ tasks:
       flisk:
         cmd: flisk open
         note: Opens the first ready frontend, or the one you name. --print shows the URL only.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/open.ts
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/open.ts
       terraform:
         status: none
         note: No command for it. terraform output only prints values.
@@ -654,7 +654,7 @@ tasks:
       flisk:
         cmd: flisk ui
         note: Terminal dashboard to watch and manage your stacks and services.
-        source: https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/ui.tsx
+        source: https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/ui.tsx
       terraform:
         status: none
         note: No dashboard. Terraform prints a plan and a result.

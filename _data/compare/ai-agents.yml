@@ -10,7 +10,7 @@ tasks:
           - flisk project agent-stack
           - flisk init agent-stack
         note: "Agent, tools, database and messaging"
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/project.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/project.ts"
       langgraph:
         cmd: "langgraph new my-app --template new-langgraph-project-python"
         source: "https://docs.langchain.com/oss/python/langgraph/local-server"
@@ -23,7 +23,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk resource bot --type agent
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts"
       langgraph:
         status: "none"
         note: "Add the graph to langgraph.json by hand"
@@ -38,7 +38,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk resource tools --type mcp
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/resource.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/resource.ts"
       langgraph:
         status: "none"
         source: "https://docs.langchain.com/langsmith/cli"
@@ -53,7 +53,7 @@ tasks:
       flisk:
         cmd: flisk up
         note: Tilt UI shows the agent
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/up.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/up.ts"
       langgraph:
         cmd: "langgraph dev"
         note: "Prints a Studio URL"
@@ -68,7 +68,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk agent sessions bot
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/agent.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/agent.ts"
       langgraph:
         status: "none"
         note: "Threads are served by the API, not the CLI"
@@ -85,7 +85,7 @@ tasks:
       flisk:
         status: "none"
         note: Local only. Flisk never deploys
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/ai-agents.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/ai-agents.md"
       langgraph:
         cmd: "langgraph build -t my-image"
         source: "https://docs.langchain.com/langsmith/cli"
@@ -98,7 +98,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/ai-agents.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/ai-agents.md"
       langgraph:
         cmd: "langgraph up"
         note: "Runs in Docker; builds the image unless --image is set"
@@ -112,7 +112,7 @@ tasks:
     cells:
       flisk:
         status: "none"
-        source: "https://github.com/flisk-sh/flisk/blob/main/docs/compare/ai-agents.md"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare/ai-agents.md"
       langgraph:
         cmd: "langgraph dockerfile Dockerfile"
         source: "https://docs.langchain.com/langsmith/cli"
@@ -125,7 +125,7 @@ tasks:
     cells:
       flisk:
         cmd: flisk connect claude
-        source: "https://github.com/flisk-sh/flisk/blob/main/cli/src/commands/connect.ts"
+        source: "https://github.com/flisk-sh/flisk-cli/blob/main/cli/src/commands/connect.ts"
       langgraph:
         status: "none"
         source: "https://docs.langchain.com/langsmith/cli"
