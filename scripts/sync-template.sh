@@ -26,7 +26,7 @@ set -euo pipefail
   else
     sha="$(git ls-remote "https://github.com/$template.git" "$ref" | awk 'NR==1{print $1}')"
     [ -n "$sha" ] || { echo "Could not find $ref in $template" >&2; exit 1; }
-    curl -fsSL "https://codeload.github.com/$template/tar.gz/$sha" | tar -xz -C "$work" --strip-components=1
+    curl --proto =https -fsSL "https://codeload.github.com/$template/tar.gz/$sha" | tar -xz -C "$work" --strip-components=1
     src="$work"
   fi
 
