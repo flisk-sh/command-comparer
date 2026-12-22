@@ -9,7 +9,7 @@
   if (!rootEl) return;
 
   var src = rootEl.getAttribute("data-src");
-  var base = rootEl.getAttribute("data-base") || "";
+  var base = sanitizeBasePath(rootEl.getAttribute("data-base"));
   var toolbar = document.getElementById("pick-toolbar");
   var chipsEl = document.getElementById("pick-chips");
   var addMenu = document.getElementById("add-menu");
@@ -184,6 +184,21 @@
     }
     box.appendChild(links);
     return box;
+  }
+
+  function sanitizeBasePath(value) {
+    if (!value) return "";
+    var raw = String(value).trim();
+
+    if (/^(?:javascript|data|vbscript):/i.test(raw)) return "";
+
+    try {
+      var u = new URL(raw, window.location.origin);
+      if (u.origin !== window.location.origin) return "";
+      return u.pathname.replace(/\/+$/, "");
+    } catch (e) {
+      return "";
+    }
   }
 
   function tabHref(tab) {
