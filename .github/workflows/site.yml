@@ -27,7 +27,9 @@ jobs:
       - name: Run the tests
         run: bun test
       - name: Check the command data
-        run: ruby scripts/check-data.rb
+        run: |
+          ruby scripts/check-data.test.rb
+          ruby scripts/check-data.rb
       - name: Build site
         run: bundle exec jekyll build
         env:
