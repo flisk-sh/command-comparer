@@ -19,24 +19,24 @@ set -euo pipefail
   work="$(mktemp -d)"
   trap 'rm -rf "$work"' EXIT
 
-  if [ -n "${COMPARER_TEMPLATE_DIR:-}" ]; then
+  if [[ -n "${COMPARER_TEMPLATE_DIR:-}" ]]; then
     src="$(cd "$COMPARER_TEMPLATE_DIR" && pwd)"
     sha="$(git -C "$src" rev-parse HEAD 2>/dev/null || echo local)"
     template="$src"
   else
     sha="$(git ls-remote "https://github.com/$template.git" "$ref" | awk 'NR==1{print $1}')"
-    [ -n "$sha" ] || { echo "Could not find $ref in $template" >&2; exit 1; }
+    [[ -n "$sha" ]] || { echo "Could not find $ref in $template" >&2; exit 1; }
     curl --proto =https -fsSL "https://codeload.github.com/$template/tar.gz/$sha" | tar -xz -C "$work" --strip-components=1
     src="$work"
   fi
 
-  [ -f "$src/.comparer-engine" ] || { echo "$template has no .comparer-engine manifest" >&2; exit 1; }
+  [[ -f "$src/.comparer-engine" ]] || { echo "$template has no .comparer-engine manifest" >&2; exit 1; }
 
   count=0
-  while IFS= read -r path || [ -n "$path" ]; do
+  while IFS= read -r path || [[ -n "$path" ]]; do
     case "$path" in ''|'#'*) continue ;; esac
     rm -rf "./$path"
-    if [ -e "$src/$path" ]; then
+    if [[ -e "$src/$path" ]]; then
       mkdir -p "$(dirname "./$path")"
       cp -R "$src/$path" "./$path"
       count=$((count + 1))
