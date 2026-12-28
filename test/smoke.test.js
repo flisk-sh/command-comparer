@@ -17,3 +17,13 @@ describe("repository smoke checks", () => {
     }
   });
 });
+
+
+describe("a click on a command's docs", () => {
+  it("counts as open_docs, on a comparison and on a picked one", () => {
+    const file = (name) => readFileSync(join(process.cwd(), name), "utf8");
+    expect(file("_layouts/tab.html")).toContain('<a href="{{ tool.docs }}" target="_blank" rel="noopener" data-flisk-event="open_docs">');
+    expect(file("assets/js/pick.js")).toContain('a.setAttribute("data-flisk-event", "open_docs");');
+    expect(JSON.parse(file("docs/gel.json")).finished.event).toEqual(["open_docs"]);
+  });
+});

@@ -232,6 +232,7 @@
       a.href = safeHref(t.docs);
       a.target = "_blank";
       a.rel = "noopener";
+      a.setAttribute("data-flisk-event", "open_docs");
       th.appendChild(a);
       th.appendChild(el("span", "th-tag", t.tagline));
       hr.appendChild(th);

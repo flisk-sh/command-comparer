@@ -44,7 +44,7 @@ layout: default
           {%- for tid in cur_tab.tools %}
           {%- assign tool = site.data.tools[tid] %}
           <th scope="col" class="col-tool{% if tid == primary %} col-primary{% endif %}" data-tool="{{ tid }}">
-            <a href="{{ tool.docs }}" target="_blank" rel="noopener">{{ tool.name }}</a>
+            <a href="{{ tool.docs }}" target="_blank" rel="noopener" data-flisk-event="open_docs">{{ tool.name }}</a>
             <span class="th-tag">{{ tool.tagline }}</span>
           </th>
           {%- endfor %}
