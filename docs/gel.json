@@ -1,5 +1,6 @@
 {
   "mode": "block",
+  "finished": { "what": "Opened a command's docs", "event": ["open_docs"] },
   "guards": {
     "secret-scan": "block",
     "pinned-actions": "report",
