@@ -377,6 +377,7 @@
     readUrl();
     input.value = state.q;
     toolbar.hidden = false;
+    if (!input.value) input.focus({ preventScroll: true });
     bind();
     renderPicker();
     renderTables();
