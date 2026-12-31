@@ -273,6 +273,8 @@
 
   readUrl();
   if (input) input.value = state.q;
+  // The toolbar was hidden at load, so the autofocus attribute would do nothing.
+  if (input && !input.value) input.focus({ preventScroll: true });
   paintChips();
   apply();
 })();
